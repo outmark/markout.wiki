@@ -12,7 +12,7 @@ Welcome to the markout wiki!
 
 **`4` Enhancement** — Decorating _`entities`_ with functionally encapsulated _`state`_. The intent here is to make it possible for enhancements to happen with minimal interference, so the opposite of what React does!
 
-## WHY
+## Why
 
 Markout’s philosophy is to leverage and maximize on the capabilities of different destinations and mediums, thus improving how we would reason about rich content features, including accessibility.
 
